@@ -124,6 +124,7 @@
  {
   "id": "20525796",
   "listing": "20525796",
+  "dupKey": "tuggen-us",
   "title": "PORSCHE 911 Carrera T",
   "variant": "Boîte manuelle 7 rapports · version US · pack allègement",
   "price": 95000,
@@ -192,6 +193,7 @@
  {
   "id": "20525796t",
   "listing": "20525796",
+  "dupKey": "tuggen-us",
   "title": "PORSCHE 911 Carrera T",
   "variant": "Garage Steinegger, Tuggen · enregistrement du 29 juin",
   "price": 95000,
@@ -254,6 +256,129 @@
    },
    {
     "gid": "1CYibAs3hLOiJ1Zi5d0IGlxY3-KpipUgU"
+   }
+  ]
+ },
+ {
+  "id": "20525796a",
+  "listing": "20525796",
+  "dupKey": "tuggen-us",
+  "title": "PORSCHE 911 Carrera T",
+  "variant": "Garage Steinegger, Tuggen · enregistrement du 26 août · 92 900 CHF",
+  "price": 92900,
+  "badge": "Manuelle",
+  "saved": "2026-08-26",
+  "year": "07.2018",
+  "km": "75'000 km",
+  "power": "370 ch (272 kW)",
+  "fuel": "Essence",
+  "trans": "Manuelle 7 rapports",
+  "cons": null,
+  "color": "Gris",
+  "bodytype": "Coupé",
+  "seller": "Garage Steinegger",
+  "place": "8856 Tuggen",
+  "short": "Même 911 Carrera T (annonce 20525796), version US / Leichtbau — prix passé à 92 900 CHF au 26 août 2026.",
+  "desc": "PORSCHE 911 Carrera T (Leichtbau) — Garage Steinegger, Tuggen (SZ).\n\nMême annonce AutoScout24 (réf. 20525796) que les fiches « version US » de juin 2026, ré-enregistrée le 26 août 2026. Le prix est passé de 95 000 à 92 900 CHF. Boîte manuelle 7 rapports, pack allègement, 75 000 km, 1re immatriculation 07.2018.\n\nGalerie : photos de l'enregistrement du 29 juin 2026 (les photos propres à cette sauvegarde d'août n'étaient pas dans le dossier).",
+  "equip": [
+   "Boîte manuelle 7 rapports",
+   "Direction essieu arrière",
+   "LED + PDLS Plus",
+   "Pack intérieur Carrera T",
+   "BOSE Surround",
+   "Sièges Adaptive Sports Plus"
+  ],
+  "img": {
+   "gid": "15FjbpFryklhPPbg-i34ofJfCdFHwiQs5"
+  },
+  "gallery": [
+   {
+    "gid": "15FjbpFryklhPPbg-i34ofJfCdFHwiQs5"
+   },
+   {
+    "gid": "1OEm6QaifDIVV-E4RoA7-GSBeg3Cy3tNZ"
+   },
+   {
+    "gid": "1M7WPxqNBm0FC6zTaE9ABxb5eBVfSLb3M"
+   },
+   {
+    "gid": "1C6Z8-676SZ8uQfwbQ-xVRN3hrrVYsWq8"
+   },
+   {
+    "gid": "1ht1ZFkxczaGM1N3LW9EseoL4Ks66tC6u"
+   },
+   {
+    "gid": "16tkW5J8xma1p0tL83cuKdjfJDYqrLJ56"
+   },
+   {
+    "gid": "1JbvcMWxUXk2DnHspMA0251VJfdzTGqcU"
+   },
+   {
+    "gid": "14ui2ub1V8M5p86X6Pr3L_nwJG99VvLx6"
+   },
+   {
+    "gid": "1hrOORWhS1JUMhywB17mIgTPcSkm5Ogtf"
+   },
+   {
+    "gid": "1yMZ9YG4amK5gXG2PUc6qyEPg57_ScSVv"
+   },
+   {
+    "gid": "1CYibAs3hLOiJ1Zi5d0IGlxY3-KpipUgU"
+   }
+  ]
+ },
+ {
+  "id": "20869973",
+  "listing": "20869973",
+  "dupKey": "tuggen-us",
+  "title": "PORSCHE 911 Carrera T",
+  "variant": "Leichtbau · Rücksitze / version US · 88 500 CHF",
+  "price": 88500,
+  "badge": "Manuelle",
+  "saved": "2026-10-24",
+  "year": "07.2018",
+  "km": "75'000 km",
+  "power": "370 ch (272 kW)",
+  "fuel": "Essence",
+  "trans": "Manuelle 7 rapports",
+  "cons": null,
+  "color": "Gris",
+  "bodytype": "Coupé",
+  "seller": "Garage Steinegger",
+  "place": "8856 Tuggen",
+  "short": "Même 911 Carrera T Tuggen (version US / Leichtbau, sièges arrière), nouvelle annonce 20869973 — 88 500 CHF au 24 octobre 2026.",
+  "desc": "PORSCHE Carrera T (Leichtbau), Rücksitze / US Vers. — Garage Steinegger, Tuggen (SZ).\n\nNouvelle annonce AutoScout24 (réf. 20869973) pour la même voiture que l'annonce 20525796 : 75 000 km, 1re immatriculation 07.2018, boîte manuelle 7 rapports, version US avec sièges arrière, pack allègement. Le prix est passé de 95 000 CHF (juin) à 92 900 CHF (26 août, encore sous 20525796) puis 88 500 CHF (24 octobre, nouvelle annonce). Expertisée, vendue avec garantie.",
+  "equip": [
+   "Boîte manuelle 7 rapports",
+   "Version US / sièges arrière",
+   "Pack allègement (Leichtbau)",
+   "Direction essieu arrière",
+   "LED + PDLS Plus",
+   "Pack intérieur Carrera T",
+   "Expertisée",
+   "Avec garantie"
+  ],
+  "img": {
+   "gid": "20869973-1940757716"
+  },
+  "gallery": [
+   {
+    "gid": "20869973-1940757716"
+   },
+   {
+    "gid": "20869973-617292139"
+   },
+   {
+    "gid": "20869973-1608379155"
+   },
+   {
+    "gid": "20869973-1944358118"
+   },
+   {
+    "gid": "20869973-1658259801"
+   },
+   {
+    "gid": "20869973-515673134"
    }
   ]
  },
@@ -494,6 +619,7 @@
  },
  {
   "id": "12307026",
+  "listing": "12307026",
   "title": "PORSCHE 911 Carrera T",
   "variant": "2018 · jaune · 38 000 km · garantie",
   "price": 109900,
@@ -516,6 +642,75 @@
    "Peinture jaune",
    "Avec garantie",
    "Propulsion"
+  ],
+  "img": {
+   "gid": "1N9RMtLYC7x8rR1Wj4cZvJlMn2iVaPsTJ"
+  },
+  "gallery": [
+   {
+    "gid": "1N9RMtLYC7x8rR1Wj4cZvJlMn2iVaPsTJ"
+   },
+   {
+    "gid": "1wMii5FaYAM66G9ff7750nCA4DRBrXWT7"
+   },
+   {
+    "gid": "1WdWKPG1MN-O6Insd2XqCqVMd7QLeLDO6"
+   },
+   {
+    "gid": "1-jOnUOZCfx3cNwsgIP9VVvpBg_8iSGOg"
+   },
+   {
+    "gid": "1A09SwmlNkkI1iqxV6OCOS2WJaRwHLQEQ"
+   },
+   {
+    "gid": "1arrWeQW4-ljMVzndpEKl9sU1aHPx4Pn9"
+   },
+   {
+    "gid": "1SEaOocVSYqXqPiAIBX8puZCji3GXVhv4"
+   },
+   {
+    "gid": "1RM0TIOcDOhgllNPvI9D-gLlVZYgKq_bR"
+   },
+   {
+    "gid": "1k_Vgyl6WAWkszAEb5sO_9ICN95SPWxVQ"
+   },
+   {
+    "gid": "1bDBOi9XlMdSJGRkMzwo7iFMN_h2kvddd"
+   },
+   {
+    "gid": "1Y1jb4lcPq9Cp78YBBbLlf12ORLOaytAX"
+   },
+   {
+    "gid": "1Il73k_9rlbJxo2h-YPNtx2jcCpQ1z4yG"
+   }
+  ]
+ },
+ {
+  "id": "12307026b",
+  "listing": "12307026",
+  "title": "PORSCHE 911 Carrera T",
+  "variant": "2018 · jaune · 44 500 km · 89 999 CHF",
+  "price": 89999,
+  "badge": "Manuelle",
+  "saved": "2026-01-21",
+  "year": "05.2018",
+  "km": "44'500 km",
+  "power": "370 ch (272 kW)",
+  "fuel": "Essence",
+  "trans": "Manuelle 7 rapports",
+  "cons": "9.5 l/100 km",
+  "color": "Jaune",
+  "bodytype": "Coupé",
+  "seller": "Sportwagen Kunz & Co",
+  "place": "9308 Lömmenschwil",
+  "short": "Même 911 Carrera T jaune (annonce 12307026), enregistrement du 21 janvier 2026 — 44 500 km, 89 999 CHF, Sportwagen Kunz & Co.",
+  "desc": "PORSCHE 911 Carrera T — peinture jaune, 1re immatriculation 05.2018.\n\nMême annonce AutoScout24 (réf. 12307026) que la fiche à 38 000 km / 109 900 CHF (2 avril 2025), ré-enregistrée le 21 janvier 2026 : 44 500 km, 89 999 CHF. Boîte manuelle 7 rapports, propulsion, vendue avec garantie par Sportwagen Kunz & Co (Schöntal 634, 9308 Lömmenschwil).\n\nGalerie : photos de l'enregistrement d'avril 2025 (les photos de janvier 2026 n'étaient pas dans le dossier).",
+  "equip": [
+   "Boîte manuelle 7 rapports",
+   "Peinture jaune",
+   "Jantes forgées 20 pouces",
+   "Échappement sport 2 sorties",
+   "Avec garantie"
   ],
   "img": {
    "gid": "1N9RMtLYC7x8rR1Wj4cZvJlMn2iVaPsTJ"
@@ -980,6 +1175,166 @@
    },
    {
     "gid": "1Udxf7pdhvXMjv1iGwe2_DMneJRXSQwro"
+   }
+  ]
+ },
+ {
+  "id": "12854620",
+  "title": "PORSCHE 911 Carrera T",
+  "variant": "2018 · rouge · 26 900 km · QCars",
+  "price": 97900,
+  "badge": "Manuelle",
+  "saved": "2025-10-22",
+  "year": "04.2018",
+  "km": "26'900 km",
+  "power": "370 ch (272 kW)",
+  "fuel": "Essence",
+  "trans": "Manuelle 7 rapports",
+  "cons": "9.5 l/100 km",
+  "color": "Rouge",
+  "bodytype": "Coupé",
+  "seller": "QCars",
+  "place": "1228 Plan-les-Ouates",
+  "short": "911 Carrera T rouge manuelle, 26 900 km, 4 places, voiture suisse — QCars, Plan-les-Ouates.",
+  "desc": "PORSCHE 911 Carrera T 4 places manuelle, carrosserie rouge, 1re immatriculation 04.2018, 26 900 km.\n\nVoiture suisse avec de nombreuses options, état annoncé irréprochable. Jantes forgées 20\", bouclier avant SportDesign, propulsion, 370 ch. Expertisée, dernière MFK le 30.05.2023. Non accidentée. Garantie 12 mois ou 20 000 km. Vendeur : QCars, Chemin de l'Abérieu 45, 1228 Plan-les-Ouates.",
+  "equip": [
+   "Boîte manuelle 7 rapports",
+   "Peinture rouge",
+   "4 jantes forgées 20 pouces",
+   "Bouclier avant SportDesign",
+   "4 places",
+   "Voiture suisse",
+   "Expertisée (MFK 30.05.2023)",
+   "Garantie 12 mois / 20 000 km"
+  ],
+  "img": {
+   "gid": "12854620-462958955"
+  },
+  "gallery": [
+   {
+    "gid": "12854620-462958955"
+   },
+   {
+    "gid": "12854620-2144835542"
+   },
+   {
+    "gid": "12854620-914488593"
+   },
+   {
+    "gid": "12854620-1667779456"
+   },
+   {
+    "gid": "12854620-1405196906"
+   },
+   {
+    "gid": "12854620-1093253515"
+   },
+   {
+    "gid": "12854620-1473448624"
+   },
+   {
+    "gid": "12854620-1800677497"
+   },
+   {
+    "gid": "12854620-1630525241"
+   },
+   {
+    "gid": "12854620-398545087"
+   },
+   {
+    "gid": "12854620-41350117"
+   },
+   {
+    "gid": "12854620-233259524"
+   },
+   {
+    "gid": "12854620-319397053"
+   },
+   {
+    "gid": "12854620-268548617"
+   },
+   {
+    "gid": "12854620-2145703201"
+   }
+  ]
+ },
+ {
+  "id": "20959032",
+  "title": "PORSCHE 911 Carrera T PDK",
+  "variant": "2018 · blanche · 65 000 km · PDK",
+  "price": 83498,
+  "badge": "PDK",
+  "saved": "2026-11-10",
+  "year": "06.2018",
+  "km": "65'000 km",
+  "power": "370 ch (272 kW)",
+  "fuel": "Essence",
+  "trans": "PDK (boîte robotisée)",
+  "cons": null,
+  "color": "Blanche",
+  "bodytype": "Coupé",
+  "seller": "Etter&Straub AG",
+  "place": "3178 Bösingen",
+  "short": "911 Carrera T PDK blanche, 65 000 km, CH-AUTO 1re main — l'annonce est titrée « Carrera PDK » par le vendeur.",
+  "desc": "PORSCHE 911 Carrera T PDK — carrosserie blanche, intérieur noir, 1re immatriculation 06.2018, 65 000 km.\n\nNote : l'annonce AutoScout24 (réf. 20959032) est titrée « PORSCHE 911 Carrera PDK » par le vendeur ; il s'agit bien d'une Carrera T (intitulé d'annonce erroné).\n\nCH-AUTO, 1re main. État annoncé excellent, MFK récente, garantie Porsche Approved en cours. Prix catalogue 132 270 CHF. Expertisée, garantie 16 mois ou 200 000 km. Vendeur : Etter&Straub AG, Auriedstrasse 2, 3178 Bösingen.",
+  "equip": [
+   "Boîte PDK",
+   "Peinture blanche",
+   "LED + PDLS Plus",
+   "BOSE Surround",
+   "Volant cuir chauffant",
+   "CH-AUTO, 1re main",
+   "Expertisée",
+   "Garantie Porsche Approved (16 mois / 200 000 km)"
+  ],
+  "img": {
+   "gid": "20959032-1893806491"
+  },
+  "gallery": [
+   {
+    "gid": "20959032-1893806491"
+   },
+   {
+    "gid": "20959032-158446729"
+   },
+   {
+    "gid": "20959032-1216475035"
+   },
+   {
+    "gid": "20959032-1447995319"
+   },
+   {
+    "gid": "20959032-1049926765"
+   },
+   {
+    "gid": "20959032-1430703094"
+   },
+   {
+    "gid": "20959032-1556573735"
+   },
+   {
+    "gid": "20959032-391984847"
+   },
+   {
+    "gid": "20959032-1650441387"
+   },
+   {
+    "gid": "20959032-1365609143"
+   },
+   {
+    "gid": "20959032-1405086295"
+   },
+   {
+    "gid": "20959032-1114373429"
+   },
+   {
+    "gid": "20959032-2025153070"
+   },
+   {
+    "gid": "20959032-2089787939"
+   },
+   {
+    "gid": "20959032-858852731"
    }
   ]
  }
