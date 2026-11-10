@@ -69,6 +69,14 @@
   .duplink .t{font-weight:700;font-size:13.5px}
   .duplink .s{font-size:12px;color:var(--muted);margin-top:2px}
   .duplink .go{margin-left:auto;color:var(--muted)}.duplink .go svg{width:18px;height:18px}
+  .histrow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1px solid var(--line2);border-radius:10px;padding:10px 12px;margin-top:8px;font-family:inherit}
+  .histrow.current{border-color:var(--yellow-dark);box-shadow:0 2px 10px rgba(0,0,0,.08)}
+  .histrow img{width:64px;height:46px;object-fit:cover;border-radius:6px;flex:none;background:#e9e9ec}
+  .histrow .t{font-weight:700;font-size:13.5px}
+  .histrow .s{font-size:12px;color:var(--muted);margin-top:2px;line-height:1.45}
+  .histrow a.as24{color:var(--ink);text-decoration:underline;text-underline-offset:2px;font-weight:700}
+  .histrow a.as24:hover{color:var(--yellow-dark)}
+  .histrow .tag{display:inline-block;margin-left:8px;font-size:10.5px;font-weight:800;color:#7a5c00;background:#fff4d6;border:1px solid #f0d98a;padding:1px 7px;border-radius:10px;vertical-align:middle}
   .card .body{padding:16px 18px;display:flex;flex-direction:column;min-width:0}
   .card .title{font-size:18px;font-weight:800;letter-spacing:-.2px}
   .card .desc{color:var(--muted);font-size:13px;margin-top:5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -552,6 +560,8 @@
  },
  {
   "id": "20493502",
+  "listing": "20493502",
+  "dupKey": "car44-ceramic",
   "title": "PORSCHE 911 Carrera T PDK",
   "variant": "991.2 · PDK · freins céramique · jantes 20\"",
   "price": 89900,
@@ -1210,6 +1220,8 @@
  },
  {
   "id": "12744103",
+  "listing": "12744103",
+  "dupKey": "car44-ceramic",
   "title": "PORSCHE 911 Carrera T PDK",
   "variant": "Grise · freins céramique",
   "price": 94900,
@@ -1507,6 +1519,7 @@
   ]
  }
 ]
+
 </script>
 <script>
 /* ---------- ICONS ---------- */
@@ -1524,8 +1537,35 @@ const I = {
   cam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>',
   copies:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>'
 };
-function dupsOf(c){ const k=c.dupKey||c.listing; return k ? CARS.filter(x=>(x.dupKey||x.listing)===k) : [c]; }
+function carKey(c){ return c.dupKey||c.listing||c.id; }
+function dupsOf(c){ const k=carKey(c); return k ? CARS.filter(x=>carKey(x)===k) : [c]; }
+function dateKey(c){ return (c.saved&&String(c.saved).trim())||''; }
+function listingId(c){ return String(c.listing||String(c.id).replace(/[a-z]+$/i,'')); }
+function listingNum(c){ const n=parseInt(listingId(c),10); return isNaN(n)?0:n; }
+function byChrono(a,b){
+  const da=dateKey(a), db=dateKey(b);
+  if(da && db){ const cmp=da.localeCompare(db); if(cmp) return cmp; }
+  return listingNum(a)-listingNum(b);
+}
+function byRecent(a,b){ return byChrono(b,a); }
+function latestOf(c){ return dupsOf(c).slice().sort(byRecent)[0]; }
+function uniqueCars(){
+  const seen=new Set(), out=[];
+  for(const c of CARS){
+    const k=carKey(c);
+    if(seen.has(k)) continue;
+    seen.add(k);
+    out.push(latestOf(c));
+  }
+  return out;
+}
+function as24Url(c){ return 'https://www.autoscout24.ch/fr/d/'+listingId(c); }
+function fmtPriceShort(p){
+  if(p==null||p==='') return '—';
+  return Number(p).toLocaleString('fr-CH').replace(/\u00a0|\u202f|,/g,"'");
+}
 
+/* ---------- IMAGE URL HELPER (autoscout24 CDN, with format fallback) ---------- */
 /* ---------- IMAGE URL HELPER (autoscout24 CDN, with format fallback) ---------- */
 function pfx(listingId){ return String(parseInt(listingId,10)%1000); } // CDN folder = id % 1000
 function imgUrl(listingId, imageId, ext, w){
@@ -1573,9 +1613,19 @@ function specRow(c){
 }
 function cardImg(c,w){
   if(!c.img) return `<img src="${PLACEHOLDER}" alt="${c.title}">`;
-  const n=(c.gallery?c.gallery.length:1);
+  const n=(c.gallery&&c.gallery.length)?c.gallery.length:1;
   return `<span class="imgcount">${I.cam}${n}</span>
       <img src="${srcOf(c.img,c.id,w)}" alt="${c.title}" loading="lazy" ${onerrAttr(c.img,c.id)}>`;
+}
+function histFlag(c){
+  const grp=dupsOf(c).slice().sort(byChrono);
+  if(grp.length<2) return '';
+  const first=grp[0], last=grp[grp.length-1];
+  let t=grp.length+' annonces';
+  if(first.price && last.price && first.price!==last.price){
+    t+=' · prix initial '+fmtPriceShort(first.price)+' → '+fmtPriceShort(last.price);
+  }
+  return `<span class="dupflag">${I.copies} ${t}</span>`;
 }
 function cardHTML(c){
   return `<article class="card" onclick="openCar('${c.id}')">
@@ -1589,24 +1639,31 @@ function cardHTML(c){
       <div class="desc">${c.short}</div>
       <div class="price">${fmtPrice(c.price)}</div>
       <div class="specs">${specRow(c)}</div>
-      ${dupsOf(c).length>1?`<span class="dupflag">${I.copies} Vue ${dupsOf(c).length} fois dans la collection</span>`:''}
+      ${histFlag(c)}
       <div class="seller">${c.seller}<span class="dot"></span>${c.place}</div>
     </div>
   </article>`;
 }
 function renderList(){
-  let arr=[...CARS];
+  let arr=uniqueCars();
   const s=document.getElementById('sort').value;
   const kmN=v=>{const n=parseInt(String(v||'').replace(/[^0-9]/g,''));return isNaN(n)?Infinity:n;};
   if(s==='price-asc') arr.sort((a,b)=>(a.price||1e9)-(b.price||1e9));
   if(s==='price-desc') arr.sort((a,b)=>(b.price||0)-(a.price||0));
   if(s==='km-asc') arr.sort((a,b)=>kmN(a.km)-kmN(b.km));
   if(s==='km-desc') arr.sort((a,b)=>(kmN(b.km)===Infinity?-1:kmN(b.km))-(kmN(a.km)===Infinity?-1:kmN(a.km)));
-  if(s==='date-desc') arr.sort((a,b)=>(SAVED[b.id]||'0').localeCompare(SAVED[a.id]||'0'));
-  if(s==='date-asc') arr.sort((a,b)=>(SAVED[a.id]||'9').localeCompare(SAVED[b.id]||'9'));
+  if(s==='date-desc') arr.sort((a,b)=>{
+    const da=dateKey(a), db=dateKey(b);
+    if(da&&db){ const cmp=db.localeCompare(da); if(cmp) return cmp; }
+    return listingNum(b)-listingNum(a);
+  });
+  if(s==='date-asc') arr.sort((a,b)=>{
+    const da=dateKey(a), db=dateKey(b);
+    if(da&&db){ const cmp=da.localeCompare(db); if(cmp) return cmp; }
+    return listingNum(a)-listingNum(b);
+  });
   document.getElementById('list').innerHTML=arr.map(cardHTML).join('');
-  const uniq=new Set(CARS.map(c=>c.dupKey||c.listing||c.id)).size;
-  document.getElementById('count').textContent=CARS.length+' annonces · '+uniq+' voitures uniques';
+  document.getElementById('count').textContent=arr.length+' voiture'+(arr.length>1?'s':'')+' unique'+(arr.length>1?'s':'');
 }
 
 /* ---------- RENDER DETAIL ---------- */
@@ -1624,11 +1681,38 @@ function gShow(i){
   document.querySelectorAll('.thumbs img').forEach((t,k)=>t.classList.toggle('active',k===gIndex));
 }
 function gPrev(){gShow(gIndex-1)} function gNext(){gShow(gIndex+1)}
+function histBox(grp){
+  if(grp.length<2) return '';
+  const first=grp[0], last=grp[grp.length-1];
+  const rows=grp.map(o=>{
+    const lid=listingId(o);
+    const dt=fmtDate(o.id)||'Date non renseignée';
+    const isLast=o.id===last.id;
+    const thumb=o.img?`<img src="${srcOf(o.img,o.id,170)}" ${onerrAttr(o.img,o.id)} alt="">`:'';
+    const km=o.km?` · ${o.km}`:'';
+    const tag=isLast?`<span class="tag">annonce actuelle</span>`:'';
+    return `<div class="histrow${isLast?' current':''}">
+      ${thumb}
+      <div>
+        <div class="t">${dt} — ${fmtPrice(o.price)}${tag}</div>
+        <div class="s">Réf. <a class="as24" href="${as24Url(o)}" target="_blank" rel="noopener noreferrer">AutoScout24 ${lid}</a>${km} · ${o.seller}${o.place?' · '+o.place:''}</div>
+      </div>
+    </div>`;
+  }).join('');
+  let intro=grp.length+' annonces enregistrées pour cette voiture';
+  if(first.price && last.price){
+    intro+=' · prix initial '+fmtPriceShort(first.price)+' → '+fmtPriceShort(last.price);
+  }
+  intro+='.';
+  return `<div class="dupbox"><h2>${I.copies} Historique des annonces</h2><p>${intro}</p>${rows}</div>`;
+}
 function renderDetail(c){
+  const grp=dupsOf(c).slice().sort(byChrono);
+  const latest=grp[grp.length-1];
+  c=latest;
   gCar=c; gImgs=c.gallery||(c.img?[c.img]:[]); gIndex=0;
-  const equip=c.equip.map(e=>`<li>${e}</li>`).join('');
-  const grp=dupsOf(c), others=grp.filter(x=>x.id!==c.id);
-  const dupHTML = grp.length>1 ? `<div class="dupbox"><h2>${I.copies} Cette voiture apparaît ${grp.length} fois dans la collection</h2><p>Même annonce AutoScout24 (réf. ${c.listing||c.id}) enregistrée plusieurs fois. Autres occurrences :</p>${others.slice().sort((a,b)=>(SAVED[a.id]||'').localeCompare(SAVED[b.id]||'')).map(o=>`<button class="duplink" onclick="openCar('${o.id}')"><img src="${srcOf(o.img,o.id,170)}" ${onerrAttr(o.img,o.id)}><div><div class="t">${fmtDate(o.id)||'—'} — ${fmtPrice(o.price)}</div><div class="s">${o.seller} · ${o.place} · ${(o.gallery||[o.img]).filter(Boolean).length} photos</div></div><span class="go">${I.chevR}</span></button>`).join('')}</div>` : '';
+  const equip=(c.equip||[]).map(e=>`<li>${e}</li>`).join('');
+  const dupHTML=histBox(grp);
   let galleryHTML;
   if(!gImgs.length){
     galleryHTML=`<div class="gallery"><div class="main"><img src="${PLACEHOLDER}" alt="${c.title}"></div></div>`;
@@ -1645,7 +1729,7 @@ function renderDetail(c){
       </div>`;
   }
   document.getElementById('detail').innerHTML=`
-   <div class="back" onclick="goHome()">${I.chevL} Retour aux annonces</div>
+   <div class="back" onclick="goHome()">${I.chevL} Retour à la liste</div>
    <div class="dgrid">
      <div>${galleryHTML}</div>
      <aside>
