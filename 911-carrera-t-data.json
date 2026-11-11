@@ -1472,7 +1472,7 @@
   "sadN": 30,
   "sadUrl": "https://odieg-data.old-waterfall-9f0c.workers.dev/tableaux?q=30%20Gris",
   "short": "Même 911 Carrera T PDK argent / PCCB (ex-CAR44), nouvelle annonce 20947531 chez Unicorn Cars — 61 000 km, 84 900 CHF. L'annonce indique à tort « boîte manuelle ».",
-  "desc": "PORSCHE 911 Carrera T PDK — carrosserie argent métallisé, intérieur noir, 1re immatriculation 08.2018, 61 000 km.\n\nMême voiture que les annonces CAR44 12744103 / 20493502 (Schindellegi) : PDK, freins céramique (étriers jaunes), pack Sport Chrono, jantes 20\" noires, monogramme PORSCHE sur les flancs, sièges sport tissu/cuir brodés 911. Le kilométrage est passé de 60 500 km (10 nov. 2025) à 60 900 km (annonce CAR44) puis 61 000 km ; le prix de 94 900 CHF à 89 900 CHF puis 84 900 CHF.\n\nNote : l'annonce AutoScout24 (réf. 20947531) et la fiche Unicorn Cars indiquent « Schaltgetriebe / boîte manuelle » et 4 places ; les photos montrent clairement le levier PDK et la plage arrière typique Carrera T (2 places, sièges arrière supprimés). Le titre vendeur mentionne correctement PCCB, PDK et caméra de recul.\n\nCH-Fahrzeug, prix catalogue 140 600 CHF, certificat de type 1PF687. Fraîchement expertisée (MFK 28.10.2026), garantie 3 mois ou 3 000 km. Vendeur : Unicorn Cars GmbH, Eymattweg 8, 3506 Grosshöchstetten.",
+  "desc": "PORSCHE 911 Carrera T PDK — carrosserie argent métallisé, intérieur noir, 1re immatriculation 08.2018, 61 000 km.\n\nMême voiture que les annonces CAR44 12744103 / 20493502 (Schindellegi) : PDK, freins céramique (étriers jaunes), pack Sport Chrono, jantes 20\" noires, monogramme PORSCHE sur les flancs, sièges sport tissu/cuir brodés 911. Le kilométrage est passé de 60 500 km (10 nov. 2025) à 60 900 km (annonce CAR44) puis 61 000 km ; le prix de 94 900 CHF à 89 900 CHF puis 84 900 CHF.\n\nNote : l'annonce AutoScout24 (réf. 20947531) et la fiche Unicorn Cars indiquent « Schaltgetriebe / boîte manuelle » et 4 places ; les photos montrent clairement le levier PDK et la plage arrière typique Carrera T (2 places, sièges arrière supprimés). Le titre vendeur mentionne correctement PCCB, PDK et caméra de recul.\n\nCH-Fahrzeug, prix catalogue 140 600 CHF, certificat de type 1PF687. Fraîchement expertisée (MFK 28.10.2026), garantie 3 mois ou 3 000 km. Vendeur : Unicorn Cars GmbH, Eymattweg 8, 3506 Grosshöchstetten.\n\nGalerie actualisée le 11 novembre 2026 (22 photos de l'annonce actuelle Unicorn Cars / AutoScout).",
   "equip": [
    "Boîte PDK",
    "Freins céramique (PCCB)",
@@ -1484,47 +1484,74 @@
    "Expertisée (MFK 28.10.2026)"
   ],
   "img": {
-   "gid": "20947531-290946319"
+   "gid": "20947531-304324955"
   },
   "gallery": [
    {
-    "gid": "20947531-290946319"
+    "gid": "20947531-304324955"
    },
    {
-    "gid": "20947531-1365643608"
+    "gid": "20947531-666335923"
    },
    {
-    "gid": "20947531-1285926234"
+    "gid": "20947531-1109806009"
    },
    {
-    "gid": "20947531-541189152"
+    "gid": "20947531-1176040090"
    },
    {
-    "gid": "20947531-879006684"
+    "gid": "20947531-221655826"
    },
    {
-    "gid": "20947531-1747338564"
+    "gid": "20947531-1110542077"
    },
    {
-    "gid": "20947531-1430906342"
+    "gid": "20947531-47096123"
    },
    {
-    "gid": "20947531-1121878634"
+    "gid": "20947531-1345299138"
    },
    {
-    "gid": "20947531-1893846122"
+    "gid": "20947531-1175882836"
    },
    {
-    "gid": "20947531-2573922"
+    "gid": "20947531-848069863"
    },
    {
-    "gid": "20947531-231525680"
+    "gid": "20947531-649068502"
    },
    {
-    "gid": "20947531-1377555543"
+    "gid": "20947531-1827804905"
    },
    {
-    "gid": "20947531-577319714"
+    "gid": "20947531-372327646"
+   },
+   {
+    "gid": "20947531-2090181510"
+   },
+   {
+    "gid": "20947531-2020261859"
+   },
+   {
+    "gid": "20947531-801415378"
+   },
+   {
+    "gid": "20947531-1257030126"
+   },
+   {
+    "gid": "20947531-1628840162"
+   },
+   {
+    "gid": "20947531-1446267486"
+   },
+   {
+    "gid": "20947531-1102990986"
+   },
+   {
+    "gid": "20947531-1764077866"
+   },
+   {
+    "gid": "20947531-543257741"
    }
   ]
  }
