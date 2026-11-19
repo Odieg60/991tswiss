@@ -1638,5 +1638,42 @@
     "gid": "20947531-543257741"
    }
   ]
+ },
+ {
+  "id": "20996780",
+  "listing": "20996780",
+  "title": "PORSCHE 911 Carrera T",
+  "variant": "2018 · grise · 75 000 km · manuelle · version US",
+  "price": 84900,
+  "badge": "Manuelle",
+  "saved": "2026-11-19",
+  "year": "07.2018",
+  "km": "75'000 km",
+  "power": "370 ch (272 kW)",
+  "fuel": "Essence",
+  "trans": "Manuelle 7 rapports",
+  "cons": null,
+  "color": "Gris",
+  "bodytype": "Coupé",
+  "seller": "Garage Steinegger",
+  "place": "8856 Tuggen",
+  "short": "911 Carrera T manuelle 7 rapports, version US, 75 000 km, 1re immatriculation 07.2018 — Garage Steinegger, Tuggen.",
+  "desc": "PORSCHE Carrera T / US Version / Handschalter — Garage Steinegger, Tuggen (SZ).\n\nAnnonce AutoScout24 (réf. 20996780) du 19 novembre 2026 : boîte manuelle 7 rapports, version US, 1re immatriculation 07.2018, 75 000 km, 370 ch, carrosserie argent, intérieur noir. Expertisée, non accidentée, vendue avec garantie 12 mois ou 20 000 km. Vendeur : Garage Steinegger, Linthstrasse 51a, 8856 Tuggen.\n\nGalerie : seule la photo de couverture de l'annonce AutoScout24 a pu être enregistrée ; les autres photos de l'annonce n'étaient pas accessibles (identifiants d'images non exposés).",
+  "equip": [
+   "Boîte manuelle 7 rapports",
+   "Version US",
+   "Carrosserie argent",
+   "Intérieur noir",
+   "Expertisée",
+   "Garantie 12 mois / 20 000 km"
+  ],
+  "img": {
+   "gid": "20996780-178114779"
+  },
+  "gallery": [
+   {
+    "gid": "20996780-178114779"
+   }
+  ]
  }
 ]
